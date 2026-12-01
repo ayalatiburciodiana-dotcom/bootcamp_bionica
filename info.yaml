@@ -2,7 +2,7 @@
 project:
   title:        "mux"      # Project title
   author:       "ayala"      # Your name
-  discord:      "xxxx"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  discord:      "rsrsjrx"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Multiplexor"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
